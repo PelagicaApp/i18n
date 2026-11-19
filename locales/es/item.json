@@ -110,5 +110,14 @@
   "resolution": "Resolución",
   "sample_rate": "Frecuencia de muestreo",
   "season_episode": "T{{season}} E{{episode}}",
-  "subtitle_download_description": "Descarga los subtítulos disponibles para este elemento."
+  "subtitle_download_description": "Descarga los subtítulos disponibles para este elemento.",
+  "add_to_watchlist": "Añadir a Pendientes",
+  "basic": "Básico",
+  "continue_episode": "Continuar T{{season}} E{{episode}}",
+  "ref_frames": "Fotogramas de Referencia",
+  "remove_from_watchlist": "Eliminar de Pendientes",
+  "tv_db_slug_id": "ID slug de TVDB",
+  "unfavorite": "Quitar de favoritos",
+  "video_range": "Rango de Vídeo",
+  "video_range_type": "Tipo de Rango de Vídeo"
 }

@@ -24,5 +24,6 @@
   "assSubtitlesUnsupported": "Este formato de subtítulos no es compatible con este dispositivo.",
   "seasonEpisode": "T{{season}} E{{episode}}",
   "skipIntro": "Saltar Intro",
-  "skipOutro": "Saltar Créditos"
+  "skipOutro": "Saltar Créditos",
+  "audioTracks": "Pistas de Audio"
 }
