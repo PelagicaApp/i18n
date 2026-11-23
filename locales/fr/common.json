@@ -51,5 +51,7 @@
   "close": "Fermer",
   "download": "Télécharger",
   "name": "Nom",
-  "path": "Chemin"
+  "path": "Chemin",
+  "couldnt_load_items": "Impossible de charger le contenu",
+  "couldnt_load_libraries": "Impossible de charger la librairie"
 }
