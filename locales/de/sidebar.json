@@ -57,5 +57,6 @@
     "avatar_invalid_file": "Bitte wähle eine Bilddatei",
     "crop_avatar_description": "Ziehe und zoomen, um auszuwählen, wie dein Avatar gerahmt ist.",
     "zoom": "Zoomen",
-    "preview": "Vorschau"
+    "preview": "Vorschau",
+    "admin_dashboard": "Admin Dashboard"
 }

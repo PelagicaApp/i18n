@@ -57,5 +57,6 @@
     "avatar_invalid_file": "Please choose an image file",
     "crop_avatar_description": "Drag and zoom to choose how your avatar is framed.",
     "zoom": "Zoom",
-    "preview": "Preview"
+    "preview": "Preview",
+    "admin_dashboard": "Admin Dashboard"
 }

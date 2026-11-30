@@ -1,0 +1,17 @@
+{
+    "title": "Admin",
+    "server": "Server",
+    "dashboard": "Dashboard",
+    "activity": "Aktivität",
+    "devices": "Geräte",
+    "scheduled_tasks": "Geplante Aufgaben",
+    "category_server": "Server",
+    "general": "Allgemein",
+    "users": "Benutzer",
+    "libraries": "Bibliotheken",
+    "playback": "Wiedergabe",
+    "networking": "Netzwerk",
+    "plugins": "Plugins",
+    "category_pelagica": "Pelagica",
+    "pelagica_settings": "Pelagica Einstellungen"
+}
