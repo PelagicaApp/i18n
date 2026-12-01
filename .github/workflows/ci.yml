@@ -26,7 +26,8 @@ jobs:
                   git diff --exit-code Tests/PelagicaI18nTests/Fixtures/
 
     swift:
-        runs-on: macos-latest
+        runs-on: ubuntu-latest
+        container: swift:6.0
         steps:
             - uses: actions/checkout@v5
             - run: swift test
