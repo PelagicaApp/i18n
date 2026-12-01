@@ -40,5 +40,19 @@
     "path_transcode": "Transcodes",
     "path_logs": "Logs",
     "path_web": "Web",
-    "path_free_of_total": "{{free}} frei von {{total}}"
+    "path_free_of_total": "{{free}} frei von {{total}}",
+    "scan_all_libraries": "Scan All Libraries",
+    "scan_started": "Bibliotheksscan gestartet",
+    "scan_failed": "Konnte den Bibliotheksscan nicht starten",
+    "restart": "Neustart",
+    "restart_confirm_title": "Server neustarten?",
+    "restart_confirm_description": "Jellyfin wird neu gestartet. Aktive Streams werden gestoppt und der Server ist für einen Moment nicht verfügbar.",
+    "restart_started": "Server wird neu gestartet",
+    "restart_failed": "Konnte den Server nicht neu starten",
+    "shutdown": "Herunterfahren",
+    "shutdown_confirm_title": "Server herunterfahren?",
+    "shutdown_confirm_description": "Jellyfin wird vollständig gestoppt. Du musst ihn manuell auf der Host-Maschine wieder starten.",
+    "shutdown_started": "Server wird heruntergefahren",
+    "shutdown_failed": "Konnte den Server nicht herunterfahren",
+    "cancel": "Abbrechen"
 }

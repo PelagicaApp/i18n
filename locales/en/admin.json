@@ -40,5 +40,19 @@
     "path_transcode": "Transcodes",
     "path_logs": "Logs",
     "path_web": "Web",
-    "path_free_of_total": "{{free}} free of {{total}}"
+    "path_free_of_total": "{{free}} free of {{total}}",
+    "scan_all_libraries": "Scan All Libraries",
+    "scan_started": "Library scan started",
+    "scan_failed": "Couldn't start the library scan",
+    "restart": "Restart",
+    "restart_confirm_title": "Restart Server?",
+    "restart_confirm_description": "Jellyfin will restart. Active streams will stop and the server will be unavailable for a moment.",
+    "restart_started": "Server is restarting",
+    "restart_failed": "Couldn't restart the server",
+    "shutdown": "Shut Down",
+    "shutdown_confirm_title": "Shut Down Server?",
+    "shutdown_confirm_description": "Jellyfin will stop completely. You'll need to start it again manually on the host machine.",
+    "shutdown_started": "Server is shutting down",
+    "shutdown_failed": "Couldn't shut down the server",
+    "cancel": "Cancel"
 }
