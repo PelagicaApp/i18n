@@ -22,15 +22,16 @@ The Swift target is rooted at the repo (`path: "."`) so it can bundle `locales/`
 - Strings use i18next syntax: `{{variable}}` for interpolation and `<tag>…</tag>` for markup rendered with `<Trans>`.
 - Plurals use i18next v4 / CLDR suffixes. Add every form the language needs:
 
-  | Language           | Forms                                |
-  | ------------------ | ------------------------------------ |
-  | en, de, sv         | `_one`, `_other`                     |
-  | es, fr, it, pt     | `_one`, `_many` (millions), `_other` |
-  | pl                 | `_one`, `_few`, `_many`, `_other`    |
-  | ro                 | `_one`, `_few`, `_other`             |
-  | ja, vi             | `_other`                             |
+    | Language       | Forms                                |
+    | -------------- | ------------------------------------ |
+    | en, de, sv     | `_one`, `_other`                     |
+    | es, fr, it, pt | `_one`, `_many` (millions), `_other` |
+    | pl             | `_one`, `_few`, `_many`, `_other`    |
+    | ro             | `_one`, `_few`, `_other`             |
+    | ja, vi         | `_other`                             |
 
-  In code, always call the base key with a count: `t('season_count', { count })`. i18next and the Swift `Localizer` pick the form.
+    In code, always call the base key with a count: `t('season_count', { count })`. i18next and the Swift `Localizer` pick the form.
+
 - Missing keys fall back to English. `pnpm validate` lists how many keys each language is missing.
 
 ### Adding a language
@@ -40,6 +41,12 @@ The Swift target is rooted at the repo (`path: "."`) so it can bundle `locales/`
 3. Run `pnpm generate:fixtures`. If the language has plural rules the Swift side doesn't know yet, `swift test` fails until you add them to `Sources/PelagicaI18n/PluralRules.swift`.
 
 ## JavaScript
+
+The package is published to `https://npm.pelagica.app/`. Point the `@pelagica` scope at it in your `.npmrc`:
+
+```ini
+@pelagica:registry=https://npm.pelagica.app/
+```
 
 ```sh
 pnpm add @pelagica/i18n
@@ -99,8 +106,8 @@ Both packages share one version and one tag.
 1. Bump `version` in `package.json` and commit.
 2. Tag and push:
 
-   ```sh
-   git tag v1.4.0 && git push origin v1.4.0
-   ```
+    ```sh
+    git tag v1.4.0 && git push origin v1.4.0
+    ```
 
-   The release workflow runs CI, publishes to npm (trusted publishing), and creates a GitHub release. SPM consumers resolve the tag directly.
+    The release workflow runs CI, publishes to `npm.pelagica.app`, and creates a GitHub release. SPM consumers resolve the tag directly.
