@@ -17,3 +17,17 @@ tasks:
         cmds:
             - git push origin HEAD:refs/tags/v{{.VERSION}}
             - git tag v{{.VERSION}}
+
+    bumpminor:
+        desc: Bump the minor version in package.json, commit, push and tag it
+        preconditions:
+            - sh: '[ -z "$(git status --porcelain)" ]'
+              msg: 'Working tree is dirty'
+            - sh: '[ "$(git branch --show-current)" = "main" ]'
+              msg: 'Must be on main'
+        cmds:
+            - npm version minor --no-git-tag-version
+            - git add package.json
+            - git commit -m "Version bump"
+            - git push origin main
+            - task version VERSION=$(node -p "require('./package.json').version")
