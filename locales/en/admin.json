@@ -82,5 +82,6 @@
     "task_status_completed": "Completed",
     "task_status_failed": "Failed",
     "task_status_cancelled": "Cancelled",
-    "task_status_aborted": "Aborted"
+    "task_status_aborted": "Aborted",
+    "running_tasks": "Running Tasks"
 }

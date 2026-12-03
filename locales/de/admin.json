@@ -82,5 +82,6 @@
     "task_status_completed": "Abgeschlossen",
     "task_status_failed": "Fehlgeschlagen",
     "task_status_cancelled": "Abgebrochen",
-    "task_status_aborted": "Abgebrochen"
+    "task_status_aborted": "Abgebrochen",
+    "running_tasks": "Laufende Aufgaben"
 }
