@@ -61,5 +61,14 @@
     "load_more": "Mehr laden",
     "activity_similar_count_one": "+{{count}} ähnliches Event",
     "activity_similar_count_other": "+{{count}} ähnliche Events",
-    "activity_hide_similar": "Ähnliche Events ausblenden"
+    "activity_hide_similar": "Ähnliche Events ausblenden",
+    "devices_error": "Konnte Geräte nicht laden.",
+    "devices_empty": "Noch keine Geräte.",
+    "device_current": "Dieses Gerät",
+    "device_delete": "Gerät entfernen",
+    "device_delete_confirm_title": "Gerät entfernen?",
+    "device_delete_confirm_description": "{{name}} wird abgemeldet und muss sich erneut anmelden, um Jellyfin zu verwenden.",
+    "device_deleted": "Gerät entfernt",
+    "device_delete_failed": "Konnte das Gerät nicht entfernen",
+    "devices_filter_all": "Alle Benutzer"
 }

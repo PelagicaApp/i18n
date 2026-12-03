@@ -61,5 +61,14 @@
     "load_more": "Load More",
     "activity_similar_count_one": "+{{count}} similar event",
     "activity_similar_count_other": "+{{count}} similar events",
-    "activity_hide_similar": "Hide similar events"
+    "activity_hide_similar": "Hide similar events",
+    "devices_error": "Couldn't load devices.",
+    "devices_empty": "No devices yet.",
+    "device_current": "This Device",
+    "device_delete": "Remove Device",
+    "device_delete_confirm_title": "Remove Device?",
+    "device_delete_confirm_description": "{{name}} will be signed out and has to sign in again to use Jellyfin.",
+    "device_deleted": "Device removed",
+    "device_delete_failed": "Couldn't remove the device",
+    "devices_filter_all": "All Users"
 }
