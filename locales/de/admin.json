@@ -54,5 +54,12 @@
     "shutdown_confirm_description": "Jellyfin wird vollständig gestoppt. Du musst ihn manuell auf der Host-Maschine wieder starten.",
     "shutdown_started": "Server wird heruntergefahren",
     "shutdown_failed": "Konnte den Server nicht herunterfahren",
-    "cancel": "Abbrechen"
+    "cancel": "Abbrechen",
+    "activity_filter_all": "Alle Aktivitäten",
+    "activity_filter_system": "System",
+    "activity_none_loaded": "Keine passende Aktivität in den geladenen Einträgen. Lade mehr, um weiter zurück zu suchen.",
+    "load_more": "Mehr laden",
+    "activity_similar_count_one": "+{{count}} ähnliches Event",
+    "activity_similar_count_other": "+{{count}} ähnliche Events",
+    "activity_hide_similar": "Ähnliche Events ausblenden"
 }

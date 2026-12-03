@@ -54,5 +54,12 @@
     "shutdown_confirm_description": "Jellyfin will stop completely. You'll need to start it again manually on the host machine.",
     "shutdown_started": "Server is shutting down",
     "shutdown_failed": "Couldn't shut down the server",
-    "cancel": "Cancel"
+    "cancel": "Cancel",
+    "activity_filter_all": "All Activity",
+    "activity_filter_system": "System",
+    "activity_none_loaded": "No matching activity in the loaded entries. Load more to search further back.",
+    "load_more": "Load More",
+    "activity_similar_count_one": "+{{count}} similar event",
+    "activity_similar_count_other": "+{{count}} similar events",
+    "activity_hide_similar": "Hide similar events"
 }
