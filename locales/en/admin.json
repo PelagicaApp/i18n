@@ -70,5 +70,17 @@
     "device_delete_confirm_description": "{{name}} will be signed out and has to sign in again to use Jellyfin.",
     "device_deleted": "Device removed",
     "device_delete_failed": "Couldn't remove the device",
-    "devices_filter_all": "All Users"
+    "devices_filter_all": "All Users",
+    "tasks_error": "Couldn't load scheduled tasks.",
+    "task_start": "Run Task",
+    "task_stop": "Stop Task",
+    "task_start_failed": "Couldn't start the task",
+    "task_stop_failed": "Couldn't stop the task",
+    "task_cancelling": "Cancelling…",
+    "task_never_run": "Never run",
+    "task_took": "took {{duration}}",
+    "task_status_completed": "Completed",
+    "task_status_failed": "Failed",
+    "task_status_cancelled": "Cancelled",
+    "task_status_aborted": "Aborted"
 }

@@ -70,5 +70,17 @@
     "device_delete_confirm_description": "{{name}} wird abgemeldet und muss sich erneut anmelden, um Jellyfin zu verwenden.",
     "device_deleted": "Gerät entfernt",
     "device_delete_failed": "Konnte das Gerät nicht entfernen",
-    "devices_filter_all": "Alle Benutzer"
+    "devices_filter_all": "Alle Benutzer",
+    "tasks_error": "Konnte geplante Aufgaben nicht laden.",
+    "task_start": "Aufgabe ausführen",
+    "task_stop": "Aufgabe stoppen",
+    "task_start_failed": "Konnte die Aufgabe nicht starten",
+    "task_stop_failed": "Konnte die Aufgabe nicht stoppen",
+    "task_cancelling": "Wird abgebrochen…",
+    "task_never_run": "Nie ausgeführt",
+    "task_took": "hat {{duration}} gedauert",
+    "task_status_completed": "Abgeschlossen",
+    "task_status_failed": "Fehlgeschlagen",
+    "task_status_cancelled": "Abgebrochen",
+    "task_status_aborted": "Abgebrochen"
 }
