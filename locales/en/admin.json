@@ -159,7 +159,7 @@
     "unrated_live_tv_channels": "Live TV channels",
     "unrated_live_tv_programs": "Live TV programs",
     "unrated_channel_content": "Channel content",
-    "unrated_other": "Other",
+    "unrated_misc": "Other",
     "parental_allowed_tags": "Allowed Tags",
     "parental_allowed_tags_description": "If set, this user only sees items with at least one of these tags.",
     "parental_blocked_tags": "Blocked Tags",
