@@ -184,5 +184,10 @@
     "day_thursday": "Thursday",
     "day_friday": "Friday",
     "day_saturday": "Saturday",
-    "day_sunday": "Sunday"
+    "day_sunday": "Sunday",
+    "avatar_change": "Change avatar",
+    "avatar_upload": "Upload Image",
+    "avatar_remove": "Remove Image",
+    "avatar_removed": "Avatar removed",
+    "avatar_remove_failed": "Couldn't remove the avatar"
 }
