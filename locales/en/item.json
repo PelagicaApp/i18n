@@ -155,5 +155,8 @@
     "go_to_series": "Go to Series",
     "playlist_items": "Playlist Items",
     "shuffle": "Shuffle",
-    "remove_from_playlist": "Remove from Playlist"
+    "remove_from_playlist": "Remove from Playlist",
+    "playlist_move_up": "Move Up",
+    "playlist_move_down": "Move Down",
+    "playlist_update_failed": "Couldn't update the playlist"
 }
