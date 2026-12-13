@@ -5,6 +5,7 @@
     "activity": "Activity",
     "devices": "Devices",
     "scheduled_tasks": "Scheduled Tasks",
+    "category_monitoring": "Monitoring",
     "category_server": "Server",
     "general": "General",
     "users": "Users",
