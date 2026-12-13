@@ -805,5 +805,19 @@
     "livetv_opt_save_images": "Save recording images",
     "livetv_opt_save_images_description": "Save the program's images next to each recording.",
     "livetv_opt_original_audio": "Keep original audio in encoded recordings",
-    "livetv_opt_original_audio_description": "Copy the original audio track when a recording is re-encoded."
+    "livetv_opt_original_audio_description": "Copy the original audio track when a recording is re-encoded.",
+    "livetv_mapping_open": "Map Channels",
+    "livetv_mapping_title": "Map Channels",
+    "livetv_mapping_description": "Choose which {{name}} channel supplies the guide data for each tuner channel. Channels Jellyfin matched on its own are marked Automatic.",
+    "livetv_mapping_search_tuner": "Search tuner channels",
+    "livetv_mapping_search_provider": "Search guide channels",
+    "livetv_mapping_choose": "Choose a guide channel",
+    "livetv_mapping_no_results": "No channels found.",
+    "livetv_mapping_no_channels": "No tuner channels use this provider. Check which tuners it's enabled for, or refresh the guide data.",
+    "livetv_mapping_error": "The channels couldn't be loaded.",
+    "livetv_mapping_manual": "Mapped",
+    "livetv_mapping_auto": "Automatic",
+    "livetv_mapping_none": "No guide data",
+    "livetv_mapping_reset": "Remove mapping",
+    "livetv_mapping_failed": "The channel mapping couldn't be saved."
 }
