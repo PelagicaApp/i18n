@@ -64,5 +64,8 @@
     "nextItemPoster": "Nächstes Poster",
     "errorLoadingItem": "Fehler beim Laden: {{message}}",
     "assSubtitlesUnsupported": "Dieses Untertitelformat wird von diesem Gerät nicht unterstützt.",
-    "versions": "Versionen"
+    "versions": "Versionen",
+    "channelGuide": "Kanalliste (G)",
+    "nextChannel": "Nächster Kanal",
+    "previousChannel": "Vorheriger Kanal"
 }
