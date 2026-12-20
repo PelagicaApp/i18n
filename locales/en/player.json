@@ -64,5 +64,8 @@
     "nextItemPoster": "Next item poster",
     "errorLoadingItem": "Error loading item: {{message}}",
     "assSubtitlesUnsupported": "This subtitle format isn't supported on this device.",
-    "versions": "Versions"
+    "versions": "Versions",
+    "channelGuide": "Channel guide (G)",
+    "nextChannel": "Next channel",
+    "previousChannel": "Previous channel"
 }
