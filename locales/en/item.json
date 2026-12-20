@@ -158,5 +158,15 @@
     "remove_from_playlist": "Remove from Playlist",
     "playlist_move_up": "Move Up",
     "playlist_move_down": "Move Down",
-    "playlist_update_failed": "Couldn't update the playlist"
+    "playlist_update_failed": "Couldn't update the playlist",
+    "extras": "Extras",
+    "extra_type_BehindTheScenes": "Behind the Scenes",
+    "extra_type_Featurette": "Featurette",
+    "extra_type_Interview": "Interview",
+    "extra_type_DeletedScene": "Deleted Scene",
+    "extra_type_Scene": "Scene",
+    "extra_type_Clip": "Clip",
+    "extra_type_Short": "Short",
+    "extra_type_Sample": "Sample",
+    "extra_type_Unknown": "Extra"
 }

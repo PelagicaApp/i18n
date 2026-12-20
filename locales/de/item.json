@@ -155,5 +155,15 @@
     "go_to_series": "Zur Serie gehen",
     "playlist_items": "Playlist-Elemente",
     "shuffle": "Zufällig abspielen",
-    "remove_from_playlist": "Aus Playlist entfernen"
+    "remove_from_playlist": "Aus Playlist entfernen",
+    "extras": "Extras",
+    "extra_type_BehindTheScenes": "Hinter den Kulissen",
+    "extra_type_Featurette": "Featurette",
+    "extra_type_Interview": "Interview",
+    "extra_type_DeletedScene": "Entfallene Szene",
+    "extra_type_Scene": "Szene",
+    "extra_type_Clip": "Clip",
+    "extra_type_Short": "Kurzfilm",
+    "extra_type_Sample": "Ausschnitt",
+    "extra_type_Unknown": "Extra"
 }
